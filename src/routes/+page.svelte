@@ -1,4 +1,8 @@
 <script lang="ts">
+    export let data: {
+        rsvpAmount: number;
+    };
+
     const jsonData = {
         ysws: {
             name: "APIs",
@@ -9,7 +13,7 @@
 
         rsvp: {
             status: "active",
-            amount: 0,
+            amount: data.rsvpAmount,
             link: "https://forms.fillout.com/t/hqK5bWxeW6us",
         },
 
