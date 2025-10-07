@@ -220,7 +220,7 @@
     @media (max-width: 600px) {
         .json-block {
             padding: 12px;
-            padding-bottom: 30px; /* Space for smaller footer */
+            padding-bottom: 30px;
         }
 
         code.json {
